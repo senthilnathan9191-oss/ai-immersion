@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R 11 0 R ] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 576 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (Functional Dependencies & Attribute Closure) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: Functional Dependencies & Candidate Keys) Tj 0 -20 Td
+(A functional dependency X -> Y means X uniquely determines Y.) Tj 0 -20 Td
+(Teacher Method for Candidate Keys using Closure \(X+\):) Tj 0 -20 Td
+(Step 1: Start with result = X.) Tj 0 -20 Td
+(Step 2: For each FD A -> B, if A is a subset of result, add B to result.) Tj 0 -20 Td
+(Step 3: Repeat until no new attributes can be added.) Tj 0 -20 Td
+(If X+ contains all attributes of relation R, X is a superkey.) Tj 0 -20 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 590 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (1NF, 2NF and 3NF Normalization) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: 1NF, 2NF, and 3NF Normalization) Tj 0 -20 Td
+(1NF Rule: Every attribute must hold atomic \(single\) values; no repeating groups.) Tj 0 -20 Td
+(2NF Rule: Must be in 1NF and have NO partial dependency \(non-prime attribute depending on part of a composite key\).) Tj 0 -20 Td
+(3NF Rule: Must be in 2NF and have NO transitive dependency \(non-prime -> non-prime\).) Tj 0 -20 Td
+(Class Decomposition Steps: Identify candidate key -> check partial deps -> split table -> check transitive deps.) Tj 0 -20 Td
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 396 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (BCNF & Lossless Join Decomposition) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: BCNF & Lossless Join) Tj 0 -20 Td
+(BCNF Rule: For every non-trivial FD X -> Y, X must be a superkey.) Tj 0 -20 Td
+(BCNF is stricter than 3NF and removes anomalies caused by overlapping candidate keys.) Tj 0 -20 Td
+(Lossless Join Check: R1 intersect R2 must be a superkey of either R1 or R2.) Tj 0 -20 Td
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 504 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (ACID Properties & Two-Phase Locking) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: ACID Properties & Two-Phase Locking \(2PL\)) Tj 0 -20 Td
+(ACID stands for Atomicity, Consistency, Isolation, Durability.) Tj 0 -20 Td
+(Two-Phase Locking \(2PL\) Method for Serializability:) Tj 0 -20 Td
+(1. Growing Phase: Transaction may acquire locks \(Shared/Exclusive\) but cannot release any lock.) Tj 0 -20 Td
+(2. Shrinking Phase: Transaction may release locks but cannot acquire any new lock.) Tj 0 -20 Td
+ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000136 00000 n 
+0000000206 00000 n 
+0000000281 00000 n 
+0000000417 00000 n 
+0000001044 00000 n 
+0000001180 00000 n 
+0000001821 00000 n 
+0000001958 00000 n 
+0000002406 00000 n 
+0000002544 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+3100
+%%EOF

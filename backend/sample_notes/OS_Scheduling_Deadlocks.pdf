@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 516 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (CPU Scheduling: SJF and Round Robin) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: CPU Scheduling \(SJF & Round Robin\)) Tj 0 -20 Td
+(Teacher's Gantt Chart Formula Method:) Tj 0 -20 Td
+(Turnaround Time \(TAT\) = Completion Time - Arrival Time.) Tj 0 -20 Td
+(Waiting Time \(WT\) = Turnaround Time - Burst Time.) Tj 0 -20 Td
+(Round Robin uses a fixed Time Quantum \(q\). Ready queue is FIFO.) Tj 0 -20 Td
+(SJF picks the arrived process with shortest burst time to minimize average waiting time.) Tj 0 -20 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 534 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (Deadlocks & Banker's Algorithm) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: Deadlocks & Banker's Algorithm) Tj 0 -20 Td
+(Four Coffman Conditions for Deadlock: Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait.) Tj 0 -20 Td
+(Banker's Safety Check Steps:) Tj 0 -20 Td
+(Step 1: Compute Need[i] = Max[i] - Allocation[i].) Tj 0 -20 Td
+(Step 2: Find process i with Need[i] <= Work; mark finished and set Work = Work + Allocation[i].) Tj 0 -20 Td
+(If all processes finish, the system is in a Safe State.) Tj 0 -20 Td
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 409 >>
+stream
+BT
+/F2 15 Tf 54 720 Td (Paging & Virtual Memory) Tj
+/F1 11 Tf 0 -28 Td
+(Topic: Paging & Virtual Memory) Tj 0 -20 Td
+(Logical address splits into Page Number \(p\) and Offset \(d\).) Tj 0 -20 Td
+(Page Table maps Page Number \(p\) to Frame Number \(f\) in physical memory.) Tj 0 -20 Td
+(Effective Access Time \(EAT\) = h * \(TLB + Mem\) + \(1 - h\) * \(TLB + 2 * Mem\), where h is TLB hit ratio.) Tj 0 -20 Td
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000199 00000 n 
+0000000274 00000 n 
+0000000410 00000 n 
+0000000977 00000 n 
+0000001113 00000 n 
+0000001698 00000 n 
+0000001835 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+2296
+%%EOF
